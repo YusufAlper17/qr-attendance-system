@@ -1,0 +1,81 @@
+{
+  "name": "qr-attendance-system",
+  "version": "1.0.0",
+  "description": "Modern, offline-first QR code-based attendance tracking system with Excel integration, dark mode, and comprehensive analytics",
+  "author": "Yusuf Alper İlhan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yusufalperilhan/qr-attendance-system.git"
+  },
+  "keywords": [
+    "qr-code",
+    "attendance",
+    "tracking",
+    "react",
+    "typescript",
+    "tailwind",
+    "pwa",
+    "offline-first",
+    "excel",
+    "indexeddb"
+  ],
+  "homepage": "https://yusufalperilhan.github.io/qr-attendance-system",
+  "bugs": {
+    "url": "https://github.com/yusufalperilhan/qr-attendance-system/issues"
+  },
+  "private": false,
+  "dependencies": {
+    "@types/node": "^20.4.2",
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "crypto-js": "^4.2.0",
+    "date-fns": "^2.30.0",
+    "dexie": "^3.2.4",
+    "dexie-react-hooks": "^1.1.7",
+    "framer-motion": "^10.16.4",
+    "html5-qrcode": "^2.3.8",
+    "jspdf": "^2.5.1",
+    "jspdf-autotable": "^3.8.2",
+    "jszip": "^3.10.1",
+    "lucide-react": "^0.552.0",
+    "qrcode": "^1.5.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hot-toast": "^2.4.1",
+    "react-scripts": "5.0.1",
+    "recharts": "^3.3.0",
+    "tailwindcss": "^3.3.3",
+    "typescript": "^4.9.5",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.1",
+    "@types/qrcode": "^1.5.5",
+    "canvas": "^2.11.2"
+  },
+  "scripts": {
+    "start": "GENERATE_SOURCEMAP=false react-scripts start",
+    "build": "GENERATE_SOURCEMAP=false react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
