@@ -157,27 +157,39 @@ npm run build
 - Detaylı grafikler ve trendleri inceleyin
 - Excel veya PDF olarak rapor alın
 
-## 🎨 Ekran Görüntüleri
+## Ekran Görüntüleri
+
+Uygulamanın temel özelliklerini gösteren ekran görüntüleri:
 
 ### Hoş Geldin Ekranı
-- Uygulamayı tanıtan karşılama
-- Özellik kartları
-- Kullanım senaryoları
+
+Karşılama ekranı, uygulamanın özelliklerini ve kullanım senaryolarını tanıtır. Özellik kartları ve hızlı başlangıç seçenekleri sunar.
+
+![Hoş Geldin Ekranı](./public/screenshots/welcome-screen.png)
 
 ### Ana Dashboard
-- Liste kartları
-- Hızlı istatistikler
-- Quick actions
 
-### Analytics
-- Katılım grafikleri
-- Aylık trendler
-- Performans metrikleri
+Tüm yoklama listelerini tek bir yerden yönetebileceğiniz kontrol paneli. Her liste için özet istatistikler ve hızlı erişim butonları.
 
-### QR Özelleştirme
-- Renk seçici
-- Boyut slider
-- Önizleme
+![Ana Dashboard](./public/screenshots/dashboard.png)
+
+### Liste Oluşturma Formu
+
+Yeni yoklama listesi oluşturma formu. Liste adı, açıklama ve geçerlilik süresi ayarları.
+
+![Liste Oluşturma Formu](./public/screenshots/create-list-form.png)
+
+### Liste Oluşturma - Excel Yükleme
+
+Excel dosyası yükleme ve önizleme. Katılımcı verilerini Excel'den içe aktararak hızlıca liste oluşturma.
+
+![Liste Oluşturma - Excel Yükleme](./public/screenshots/create-list-modal.png)
+
+### Katılımcı Yönetimi
+
+Detaylı katılımcı görünümü. İstatistik kartları, arama ve filtreleme, toplu işlemler ve export seçenekleri.
+
+![Katılımcı Yönetimi](./public/screenshots/attendance-view.png)
 
 ## 🔐 Güvenlik ve Gizlilik
 

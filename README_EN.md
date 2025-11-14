@@ -143,6 +143,40 @@ The system provides multiple export options:
    - Delete selected attendees
    - Export selected attendees
 
+## Screenshots
+
+Screenshots showcasing the main features of the application:
+
+### Welcome Screen
+
+The welcome screen introduces the application's features and use cases. It presents feature cards and quick start options.
+
+![Welcome Screen](./public/screenshots/welcome-screen.png)
+
+### Main Dashboard
+
+Control panel for managing all attendance lists from a single location. Summary statistics and quick access buttons for each list.
+
+![Main Dashboard](./public/screenshots/dashboard.png)
+
+### Create List Form
+
+Form for creating new attendance lists. Configure list name, description, and validity period settings.
+
+![Create List Form](./public/screenshots/create-list-form.png)
+
+### Create List - Excel Upload
+
+Excel file upload and preview. Quickly create lists by importing participant data from Excel files.
+
+![Create List - Excel Upload](./public/screenshots/create-list-modal.png)
+
+### Attendee Management
+
+Detailed attendee view with statistics cards, search and filtering, batch operations, and export options.
+
+![Attendee Management](./public/screenshots/attendance-view.png)
+
 ## 🎨 Customization
 
 ### Changing Theme
